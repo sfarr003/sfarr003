@@ -1,16 +1,17 @@
-## Hi there 👋
+## Hi there😁
+I’m Shaavon
 
-<!--
-**sfarr003/sfarr003** is a ✨ _special_ ✨ repository because its `README.md` (this file) appears on your GitHub profile.
+💻 Computer Science Major @ Old Dominion University
+🔐 Minoring in Cybersecurity
+🎮 Passionate about coding, game development, and tech innovation
 
-Here are some ideas to get you started:
+🚀 About Me
+🌱 Currently learning advanced Java, algorithms, and cybersecurity tools
+🎓 Expected graduation: December 2026
+🤝 Open to collaborating on web apps, games, or security projects
+🎨 Participated in HBCU Game Jam 2024 (built a space animation game, focused on graphics 🎮✨)
 
-- 🔭 I’m currently working on ...
-- 🌱 I’m currently learning ...
-- 👯 I’m looking to collaborate on ...
-- 🤔 I’m looking for help with ...
-- 💬 Ask me about ...
-- 📫 How to reach me: ...
-- 😄 Pronouns: ...
-- ⚡ Fun fact: ...
--->
+🛠️ Tech & Tools
+Languages: Java, Python, C++, JavaScript
+Web Dev: React, HTML, CSS, Node.js
+Other: Git, Linux, SQL, Cybersecurity Fundamentals
